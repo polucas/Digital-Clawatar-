@@ -1,0 +1,7 @@
+{
+  "headVisualId": "face-001",
+  "alias": "Bad Mode",
+  "operationMode": "bogus",
+  "ttsVoice": "coco",
+  "ttsProvider": "audiostack"
+}

@@ -1,0 +1,18 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+
+# Runtime
+/tmp/
+*.log
+
+# Token cache
+.unith_token_cache
+
+# Claude
+.claude/

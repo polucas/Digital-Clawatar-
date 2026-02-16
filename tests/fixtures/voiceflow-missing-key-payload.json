@@ -1,0 +1,7 @@
+{
+  "headVisualId": "face-001",
+  "alias": "VF No Key",
+  "operationMode": "voiceflow",
+  "ttsVoice": "rachel",
+  "ttsProvider": "elevenlabs"
+}

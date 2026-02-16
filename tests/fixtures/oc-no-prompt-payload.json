@@ -1,0 +1,7 @@
+{
+  "headVisualId": "face-001",
+  "alias": "OC No Prompt",
+  "operationMode": "oc",
+  "ttsVoice": "rachel",
+  "ttsProvider": "elevenlabs"
+}

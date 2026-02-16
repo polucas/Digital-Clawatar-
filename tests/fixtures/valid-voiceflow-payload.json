@@ -1,0 +1,12 @@
+{
+  "headVisualId": "face-001",
+  "name": "vf-avatar",
+  "alias": "Voiceflow Avatar",
+  "languageSpeechRecognition": "en-US",
+  "language": "en-US",
+  "ttsProvider": "elevenlabs",
+  "operationMode": "voiceflow",
+  "ttsVoice": "rachel",
+  "greetings": "Welcome!",
+  "voiceflowApiKey": "VF.abc123.xyz"
+}

@@ -1,0 +1,14 @@
+{
+  "headVisualId": "face-001",
+  "name": "plugin-avatar",
+  "alias": "Plugin Avatar",
+  "languageSpeechRecognition": "en-US",
+  "language": "en-US",
+  "ttsProvider": "audiostack",
+  "operationMode": "plugin",
+  "ttsVoice": "coco",
+  "greetings": "Hello!",
+  "pluginOperationalModeConfig": {
+    "url": "https://my-llm.example.com/chat"
+  }
+}

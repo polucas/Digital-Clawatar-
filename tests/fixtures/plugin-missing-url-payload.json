@@ -1,0 +1,7 @@
+{
+  "headVisualId": "face-001",
+  "alias": "Plugin No URL",
+  "operationMode": "plugin",
+  "ttsVoice": "coco",
+  "ttsProvider": "audiostack"
+}

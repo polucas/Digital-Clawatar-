@@ -1,0 +1,12 @@
+{
+  "headVisualId": "face-001",
+  "name": "test-avatar",
+  "alias": "Test Avatar",
+  "languageSpeechRecognition": "en-US",
+  "language": "en-US",
+  "ttsProvider": "audiostack",
+  "operationMode": "ttt",
+  "ocProvider": "playground",
+  "ttsVoice": "coco",
+  "greetings": "Hello!"
+}

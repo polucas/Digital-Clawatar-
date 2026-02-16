@@ -1,0 +1,15 @@
+{
+  "headVisualId": "face-002",
+  "name": "docqa-avatar",
+  "alias": "Doc QA Avatar",
+  "languageSpeechRecognition": "en-US",
+  "language": "en-US",
+  "ttsProvider": "azure",
+  "operationMode": "doc_qa",
+  "ocProvider": "playground",
+  "ttsVoice": "jenny",
+  "greetings": "Ask me anything!",
+  "promptConfig": {
+    "system_prompt": "Answer questions based on the uploaded documents."
+  }
+}

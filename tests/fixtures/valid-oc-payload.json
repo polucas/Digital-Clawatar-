@@ -1,0 +1,15 @@
+{
+  "headVisualId": "face-001",
+  "name": "oc-avatar",
+  "alias": "OC Avatar",
+  "languageSpeechRecognition": "en-US",
+  "language": "en-US",
+  "ttsProvider": "elevenlabs",
+  "operationMode": "oc",
+  "ocProvider": "playground",
+  "ttsVoice": "rachel",
+  "greetings": "Hi there!",
+  "promptConfig": {
+    "system_prompt": "You are a helpful sales assistant."
+  }
+}
